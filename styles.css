@@ -1,0 +1,269 @@
+/* =============================================
+   Save Our Wildlife — styles.css
+   Conservation theme: deep forest greens,
+   warm earth tones, clean nature-forward type
+   ============================================= */
+
+/* ---------- Reset & Base ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --forest:      #1B4332;
+  --canopy:      #2D6A4F;
+  --leaf:        #52B788;
+  --earth:       #8B5E3C;
+  --sand:        #F4ECD8;
+  --bark:        #3B2F2F;
+  --white:       #FFFFFF;
+  --shadow:      rgba(27, 67, 50, 0.18);
+
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-body:    'Segoe UI', system-ui, sans-serif;
+
+  --radius:  12px;
+  --trans:   0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--sand);
+  color: var(--bark);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* ---------- Skip Link (Accessibility) ---------- */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  background: var(--forest);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: 0 0 var(--radius) var(--radius);
+  font-size: 0.9rem;
+  text-decoration: none;
+  z-index: 9999;
+  transition: top var(--trans);
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background: linear-gradient(135deg, var(--forest) 0%, var(--canopy) 100%);
+  padding: 2.5rem 1.5rem 3rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.site-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(ellipse at 20% 80%, rgba(82,183,136,0.15) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(82,183,136,0.10) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.site-header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 6vw, 4rem);
+  color: var(--white);
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  position: relative;
+}
+
+.site-header h1 span {
+  color: var(--leaf);
+}
+
+.site-header .tagline {
+  color: rgba(255,255,255,0.75);
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  margin-top: 0.6rem;
+  font-style: italic;
+  position: relative;
+}
+
+/* ---------- Main Layout ---------- */
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+/* ---------- Video Section ---------- */
+.video-section {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 24px var(--shadow);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bark);
+}
+
+.video-wrapper video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* ---------- Description ---------- */
+.video-description {
+  padding: 1.5rem 1.75rem;
+  border-top: 3px solid var(--leaf);
+}
+
+.video-description p {
+  font-size: 1rem;
+  color: var(--bark);
+  line-height: 1.7;
+  max-width: 70ch;
+}
+
+.video-description p strong {
+  color: var(--forest);
+}
+
+/* ---------- Controls ---------- */
+.controls {
+  display: flex;
+  justify-content: center;
+  padding: 1.25rem 1.75rem 1.75rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.7rem 1.6rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background var(--trans), transform var(--trans), box-shadow var(--trans);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--leaf);
+  outline-offset: 3px;
+}
+
+.btn-primary {
+  background: var(--canopy);
+  color: var(--white);
+  box-shadow: 0 3px 12px var(--shadow);
+}
+
+.btn-primary:hover {
+  background: var(--forest);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px var(--shadow);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--earth);
+  border: 2px solid var(--earth);
+}
+
+.btn-secondary:hover {
+  background: var(--earth);
+  color: var(--white);
+}
+
+/* ---------- Info Cards ---------- */
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.25rem 1.25rem 1rem;
+  box-shadow: 0 2px 12px var(--shadow);
+  border-left: 4px solid var(--leaf);
+}
+
+.card h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--forest);
+  margin-bottom: 0.4rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.55;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.85rem;
+  color: var(--canopy);
+  background: var(--forest);
+  color: rgba(255,255,255,0.6);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .site-header {
+    padding: 2rem 1rem 2.5rem;
+  }
+
+  .video-description {
+    padding: 1.1rem 1.1rem;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ---------- Reduced Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
