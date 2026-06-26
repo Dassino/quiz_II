@@ -3,48 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Save Our Wildlife — a conservation campaign page featuring a promotional video about protecting endangered species." />
+  <meta name="description" content="Save Our Lions — a conservation campaign featuring a promotional video about protecting Africa's lions." />
 
-  <title>Save Our Wildlife</title>
+  <title>Save Our Lions</title>
 
-  <!-- External stylesheet (separation of content) -->
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Accessibility: skip navigation link -->
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- ══════════════════════════════════════════
-       HEADER
-  ══════════════════════════════════════════ -->
   <header class="site-header" role="banner">
-    <h1>Save Our <span>Wildlife</span></h1>
-    <p class="tagline">Every species lost is a story the Earth can never tell again.</p>
+    <h1>Save Our <span>Lions</span></h1>
+    <p class="tagline">Protecting the kings of the wild for generations to come.</p>
   </header>
 
-  <!-- ══════════════════════════════════════════
-       MAIN CONTENT
-  ══════════════════════════════════════════ -->
   <main id="main-content" tabindex="-1">
 
     <!-- Video Section -->
     <section class="video-section" aria-labelledby="video-heading">
-      <h2 id="video-heading" class="sr-only">Wildlife Promotional Video</h2>
+      <h2 id="video-heading" class="sr-only">Lion Conservation Promotional Video</h2>
 
-      <!-- 16:9 responsive wrapper -->
       <div class="video-wrapper">
         <video
           id="wildlife-video"
           controls
           preload="metadata"
           poster=""
-          aria-label="Save Our Wildlife promotional video"
+          aria-label="Save Our Lions promotional video"
         >
           <source src="wildlife.mp4" type="video/mp4" />
-          <!-- Fallback message for browsers that don't support video -->
+
           <p>
-            Your browser does not support HTML5 video.
             <a href="wildlife.mp4">Download the video</a> to watch it.
           </p>
         </video>
@@ -53,12 +43,12 @@
       <!-- Description -->
       <div class="video-description">
         <p>
-          <strong>Our planet's wildlife is disappearing at an alarming rate.</strong>
-          Habitat loss, climate change, and poaching push thousands of species closer
-          to extinction every year. This short film takes you into the heart of the
-          wilderness — reminding us what is at stake and how each of us can make a
-          difference. Watch, share, and join the movement to protect the animals we
-          cannot afford to lose.
+          <strong>Lions are among Africa's most iconic animals, yet their future is under threat.</strong>
+          Habitat loss, human-wildlife conflict, and illegal hunting have caused lion
+          populations to decline significantly over the past century. This short film
+          highlights the beauty, strength, and importance of lions in maintaining
+          healthy ecosystems. Every action counts—watch, share, and help protect
+          these magnificent animals before it's too late.
         </p>
       </div>
 
@@ -76,16 +66,15 @@
 
         <a
           class="btn btn-secondary"
-          href="https://www.worldwildlife.org/"
+          href="https://www.worldwildlife.org/species/lion"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Learn more about wildlife conservation (opens in new tab)"
+          aria-label="Learn more about lion conservation (opens in new tab)"
         >
           Learn More ↗
         </a>
       </div>
 
-      <!-- ARIA live region: screen-reader announcements -->
       <div
         id="video-status"
         role="status"
@@ -95,40 +84,39 @@
       ></div>
     </section>
 
-    <!-- Info Cards -->
-    <section aria-label="Conservation facts">
+    <!-- Lion Facts -->
+    <section aria-label="Lion conservation facts">
       <div class="info-cards">
         <article class="card">
-          <h3>1 Million Species</h3>
-          <p>At risk of extinction, many within decades, according to the UN biodiversity report.</p>
+          <h3>Over 90% Decline</h3>
+          <p>Wild lion populations have declined by more than 90% over the last century due to habitat loss and human activity.</p>
         </article>
+
         <article class="card">
-          <h3>68% Population Drop</h3>
-          <p>Average decline in vertebrate populations between 1970 and 2016 (WWF Living Planet Report).</p>
+          <h3>Fewer Than 25,000</h3>
+          <p>It is estimated that fewer than 25,000 lions remain in the wild across Africa today.</p>
         </article>
+
         <article class="card">
-          <h3>You Can Help</h3>
-          <p>Supporting conservation organizations, reducing consumption, and spreading awareness all make a real impact.</p>
+          <h3>How You Can Help</h3>
+          <p>Support wildlife conservation organizations, promote sustainable tourism, and help spread awareness about protecting lions and their habitats.</p>
         </article>
       </div>
     </section>
 
   </main>
 
-  <!-- ══════════════════════════════════════════
-       FOOTER
-  ══════════════════════════════════════════ -->
   <footer class="site-footer" role="contentinfo">
-    <p>&copy; 2025 Save Our Wildlife Campaign. All rights reserved.</p>
+    <p>&copy; 2025 Save Our Lions Campaign. All rights reserved.</p>
   </footer>
 
-  <!-- Screen-reader-only utility class applied inline via style block
-       (keeps CSS file as the single source of truth for layout) -->
   <style>
     .sr-only {
       position: absolute;
-      width: 1px; height: 1px;
-      padding: 0; margin: -1px;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
       overflow: hidden;
       clip: rect(0,0,0,0);
       white-space: nowrap;
@@ -136,7 +124,7 @@
     }
   </style>
 
-  <!-- External script (separation of content) -->
   <script src="script.js"></script>
+
 </body>
 </html>
